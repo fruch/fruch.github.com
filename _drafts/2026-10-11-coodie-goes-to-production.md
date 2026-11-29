@@ -202,7 +202,7 @@ Argus now runs on coodie, fully async, on the same schema it had under cqlengine
 
 coodie lives in the [ScyllaDB GitHub organization][coodie], next to the drivers it builds on. cqlengine, meanwhile, is in maintenance mode: bug fixes, no new features. Starting with the next ScyllaDB Python driver release, importing cqlengine raises a deprecation warning that points to coodie (I sent that one in myself, [python-driver#1127][pd1127]).
 
-If you’re using Scylla from Python and like type annotations (i.e. pydantic and packages using the same approach), you might want to give coodie a try.
+If you’re using ScyllaDB from Python and like type annotations (i.e. pydantic and packages using the same approach), you might want to give coodie a try.
 If you are using cqlengine you should definitely pick it up, the [migration guide][migration] and its matching [skill][migration-skill] are good places to start understanding how to get it running.
 [issues] and [pull requests][pulls] are highly welcome.
 
