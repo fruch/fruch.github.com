@@ -103,6 +103,7 @@ So I write long sentences of uneven length, mostly about what *I* did, tried or 
 From most to least useful:
 
 1. **`python3 _tools/voice_check.py _drafts/<post>.md`.** It compares the draft with my pre-2022 posts and lists the lines with the tells above. It runs locally with the stdlib only.
+   For a Hebrew post use **`python3 _tools/voice_check_he.py _drafts/<post>.md`**: same report with Hebrew tells (חשוב לציין, בואו נצלול, לא רק…אלא גם, stock words like מרתק/חיוני). There's no Hebrew post from before ChatGPT, so add `--baseline` with older Hebrew texts I wrote when I have them.
 2. **`/stop-slop` and `/humanizer`, as checklists only.** Ask "list the tells in this paragraph", never "rewrite this".
 3. **Free web detectors: [GPTZero](https://gptzero.me) and [Pangram](https://www.pangram.com).** They highlight sentences and are the ones that caught the AI draft. Pangram's free checks are limited per day, so run it last, on the final draft.
 4. **Skip the local Hugging Face detectors** (tabularisai, desklib, the RoBERTa detectors). They scored the 96%-AI draft about 0% AI.
